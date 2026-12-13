@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LangWells | Coming soon</title>
+  <meta name="description" content="LangWells: well construction replay and offset well comparison. Coming soon.">
+  <style>
+    :root { --bg: #0B1F2A; --panel: #132F3B; --border: #2A4D5C; --text: #E8F0F4; --text-2: #9FB4BF; --accent: #00AEEF; --warn: #F0A030; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font-family: "Segoe UI", Inter, system-ui, sans-serif; }
+    main { flex: 1; width: 100%; max-width: 1040px; margin: 0 auto; padding: 48px 24px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+    .brand { font-size: 20px; font-weight: 600; margin-bottom: 40px; }
+    .brand span { color: var(--accent); }
+    .badge { display: inline-block; padding: 4px 12px; border: 1px solid var(--warn); border-radius: 999px; color: var(--warn); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+    h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.1; margin: 20px 0 16px; }
+    .lead { font-size: 18px; line-height: 1.6; color: var(--text-2); max-width: 34em; }
+    ul { list-style: none; margin-top: 32px; display: grid; gap: 12px; }
+    li { padding: 14px 16px; background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 6px; line-height: 1.5; }
+    li strong { display: block; }
+    li span { color: var(--text-2); font-size: 14px; }
+    svg { width: 100%; height: auto; max-height: 520px; }
+    footer { padding: 24px; text-align: center; color: var(--text-2); font-size: 13px; border-top: 1px solid var(--border); }
+    @media (max-width: 800px) { main { grid-template-columns: 1fr; padding-top: 32px; } .brand { margin-bottom: 28px; } svg { max-height: 360px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <div class="brand">Lang<span>Wells</span></div>
+      <div class="badge">Coming soon</div>
+      <h1>Every well has a story. Replay it.</h1>
+      <p class="lead">A workspace for well construction: follow the drilling as it happened, compare it with offset wells and ask questions of the record.</p>
+      <ul>
+        <li><strong>Replay</strong><span>Rig activity, depth and daily reports on one timeline.</span></li>
+        <li><strong>Compare</strong><span>Offset wells side by side, on the same basis.</span></li>
+        <li><strong>Ask</strong><span>Answers that point back to the records behind them.</span></li>
+      </ul>
+    </section>
+
+    <!-- Schematic only: not the path of any real well. -->
+    <svg viewBox="0 0 360 460" role="img" aria-label="Schematic of three directional well paths below a rig">
+      <g stroke="#2A4D5C" stroke-width="1">
+        <path d="M10 130 Q 120 112 200 134 T 350 126" fill="none"/>
+        <path d="M10 230 Q 130 214 210 238 T 350 224" fill="none"/>
+        <path d="M10 370 Q 120 344 220 372 T 350 358" fill="none" stroke="#F0A030" stroke-dasharray="6 6"/>
+      </g>
+      <g stroke="#9FB4BF" stroke-width="2" fill="none" stroke-linejoin="round">
+        <path d="M70 66 L90 14 L110 66 M77 48 H103 M83 32 H97 M50 66 H130"/>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path d="M90 66 V170 C90 250 130 300 200 340 C240 363 280 385 330 392" stroke="#00AEEF" stroke-width="4"/>
+        <path d="M90 66 V190 C90 290 100 340 130 420" stroke="#4CC38A" stroke-width="2.5"/>
+        <path d="M90 66 V140 C90 200 180 230 310 300" stroke="#B794F6" stroke-width="2.5"/>
+      </g>
+      <g fill="#E8F0F4">
+        <circle cx="330" cy="392" r="5"/><circle cx="130" cy="420" r="4"/><circle cx="310" cy="300" r="4"/>
+      </g>
+    </svg>
+  </main>
+  <footer>&copy; 2026 LangWells. Preview page, the application is not yet available online.</footer>
+</body>
+</html>
